@@ -37,7 +37,7 @@ Total: **11,276** lines of code across **38** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,209 · **Forks**: 631 · **Open issues**: 451 · **Contributors**: 36
+- **Stars**: 11,225 · **Forks**: 631 · **Open issues**: 451 · **Contributors**: 36
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **11,276** lines of code across **38** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 8 | 3 | 0 | 6 | 8 |
-| last60d | 2026-10-03 | 1 | 36 | 4 | 3 | 7 | 40 |
-| 90d | 2026-09-03 | 1 | 37 | 4 | 5 | 7 | 40 |
-| last180d | 2026-06-05 | 1 | 44 | 4 | 15 | 7 | 47 |
-| 360d | 2025-12-07 | 2 | 67 | 5 | 46 | 7 | 69 |
-| last720d | 2024-12-12 | 4 | 93 | 5 | 165 | 7 | 96 |
+| 30d | 2026-11-04 | 0 | 8 | 3 | 0 | 5 | 8 |
+| last60d | 2026-10-05 | 1 | 36 | 4 | 3 | 7 | 40 |
+| 90d | 2026-09-05 | 1 | 36 | 4 | 5 | 7 | 40 |
+| last180d | 2026-06-07 | 1 | 44 | 4 | 14 | 7 | 47 |
+| 360d | 2025-12-09 | 2 | 67 | 5 | 46 | 7 | 69 |
+| last720d | 2024-12-14 | 4 | 93 | 5 | 163 | 7 | 96 |
 
 ## Release assets
 
@@ -67,6 +67,17 @@ Total: **11,276** lines of code across **38** files in the top 5 languages.
 | [dufs-v0.47.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-pc-windows-msvc.zip) | 1.7 MiB | `native/win/x64` |
 | [dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz) | 2.0 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **42** distros on [repology.org](https://repology.org/project/dufs). **15** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.47.0` | ✅ latest |
+| Nix unstable | `0.47.0` | ✅ latest |
+| Void | `0.47.0` | ✅ latest |
+| Alpine edge | `0.47.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dufs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +87,4 @@ Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:39:29Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:15:04Z._
