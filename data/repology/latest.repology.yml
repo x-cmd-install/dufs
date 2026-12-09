@@ -1,29 +1,3 @@
-- repo: liguros_stable
-  srcname: www-misc/dufs
-  visiblename: www-misc/dufs
-  version: 0.40.0
-  origversion: null
-  status: outdated
-  summary: Dufs is a distinctive utility file server
-  maintainers:
-    - fallback-mnt-liguros@repology
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
-  categories:
-    - www-misc
-- repo: liguros_develop
-  srcname: www-misc/dufs
-  visiblename: www-misc/dufs
-  version: 0.40.0
-  origversion: null
-  status: legacy
-  summary: Dufs is a distinctive utility file server
-  maintainers:
-    - ceres@ceressees.dev
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
-  categories:
-    - www-misc
 - repo: alpine_3_23
   subrepo: community
   srcname: dufs
@@ -63,20 +37,6 @@
     - qaq@qaq.land
   licenses:
     - MIT OR Apache-2.0
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: dufs
-  binname: dufs
-  visiblename: dufs
-  version: 0.47.0
-  origversion: 0.47.0_1
-  status: newest
-  summary: File server that supports static serving, uploading, searching, etc
-  maintainers:
-    - chrysostom349@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: dufs
@@ -129,6 +89,19 @@
     - qaq@qaq.land
   licenses:
     - MIT OR Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: dufs
+  binname: dufs-bash-completion
+  visiblename: dufs-bash-completion
+  version: 0.47.0
+  origversion: 0.47.0-r0
+  status: newest
+  summary: Bash completions for dufs
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT OR Apache-2.0
 - repo: alpine_3_24
   subrepo: community
   srcname: dufs
@@ -168,6 +141,84 @@
     - qaq@qaq.land
   licenses:
     - MIT OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dufs
+  binname: dufs
+  visiblename: dufs
+  version: 0.47.0
+  origversion: 0.47.0-r0
+  status: newest
+  summary: A file server that supports static serving, uploading, searching, accessing control, webdav...
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dufs
+  binname: dufs-bash-completion
+  visiblename: dufs-bash-completion
+  version: 0.47.0
+  origversion: 0.47.0-r0
+  status: newest
+  summary: Bash completions for dufs
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dufs
+  binname: dufs-doc
+  visiblename: dufs-doc
+  version: 0.47.0
+  origversion: 0.47.0-r0
+  status: newest
+  summary: A file server that supports static serving, uploading, searching, accessing control, webdav... (documentation)
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dufs
+  binname: dufs-fish-completion
+  visiblename: dufs-fish-completion
+  version: 0.47.0
+  origversion: 0.47.0-r0
+  status: newest
+  summary: Fish completions for dufs
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dufs
+  binname: dufs-openrc
+  visiblename: dufs-openrc
+  version: 0.47.0
+  origversion: 0.47.0-r0
+  status: newest
+  summary: A file server that supports static serving, uploading, searching, accessing control, webdav... (OpenRC init scripts)
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT OR Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: dufs
+  binname: dufs-zsh-completion
+  visiblename: dufs-zsh-completion
+  version: 0.47.0
+  origversion: 0.47.0-r0
+  status: newest
+  summary: Zsh completions for dufs
+  maintainers:
+    - qaq@qaq.land
+  licenses:
+    - MIT OR Apache-2.0
 - repo: alpine_edge
   subrepo: community
   srcname: dufs
@@ -181,19 +232,18 @@
     - qaq@qaq.land
   licenses:
     - MIT OR Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: dufs
-  binname: dufs-bash-completion
-  visiblename: dufs-bash-completion
-  version: 0.47.0
-  origversion: 0.47.0-r0
-  status: newest
-  summary: Bash completions for dufs
+- repo: openbsd
+  srcname: www/dufs
+  binname: dufs
+  visiblename: www/dufs
+  version: 0.45.0
+  origversion: null
+  status: outdated
+  summary: file server that supports static serving, uploading, webdav
   maintainers:
-    - qaq@qaq.land
-  licenses:
-    - MIT OR Apache-2.0
+    - ports@openbsd.org
+  categories:
+    - www
 - repo: alpine_edge
   subrepo: community
   srcname: dufs
@@ -348,6 +398,18 @@
     - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
   categories:
     - www-misc
+- repo: openwrt_24_10_x86_64
+  subrepo: packages
+  srcname: feeds/packages/net/dufs
+  binname: dufs
+  visiblename: dufs
+  version: 0.46.0
+  origversion: 0.46.0-r1
+  status: outdated
+  maintainers:
+    - cnsztl@immortalwrt.org
+  categories:
+    - net
 - repo: gentoo_ovl_guru
   srcname: www-misc/dufs
   visiblename: www-misc/dufs
@@ -368,6 +430,32 @@
   origversion: null
   status: newest
   summary: Static file server
+- repo: liguros_stable
+  srcname: www-misc/dufs
+  visiblename: www-misc/dufs
+  version: 0.40.0
+  origversion: null
+  status: outdated
+  summary: Dufs is a distinctive utility file server
+  maintainers:
+    - fallback-mnt-liguros@repology
+  licenses:
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
+  categories:
+    - www-misc
+- repo: liguros_develop
+  srcname: www-misc/dufs
+  visiblename: www-misc/dufs
+  version: 0.40.0
+  origversion: null
+  status: legacy
+  summary: Dufs is a distinctive utility file server
+  maintainers:
+    - ceres@ceressees.dev
+  licenses:
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
+  categories:
+    - www-misc
 - repo: liguros_develop
   srcname: www-misc/dufs
   visiblename: www-misc/dufs
@@ -479,30 +567,6 @@
   maintainers:
     - hi@ketanvijayvargiya.com
     - holymonson@gmail.com
-- repo: openbsd
-  srcname: www/dufs
-  binname: dufs
-  visiblename: www/dufs
-  version: 0.45.0
-  origversion: null
-  status: outdated
-  summary: file server that supports static serving, uploading, webdav
-  maintainers:
-    - ports@openbsd.org
-  categories:
-    - www
-- repo: openwrt_24_10_x86_64
-  subrepo: packages
-  srcname: feeds/packages/net/dufs
-  binname: dufs
-  visiblename: dufs
-  version: 0.46.0
-  origversion: 0.46.0-r1
-  status: outdated
-  maintainers:
-    - cnsztl@immortalwrt.org
-  categories:
-    - net
 - repo: scoop
   subrepo: main
   binname: dufs
@@ -522,3 +586,17 @@
   summary: A file server that supports static serving, uploading, searching, accessing control, webdav...
   maintainers:
     - termux@github
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: dufs
+  binname: dufs
+  visiblename: dufs
+  version: 0.47.0
+  origversion: 0.47.0_1
+  status: newest
+  summary: File server that supports static serving, uploading, searching, etc
+  maintainers:
+    - chrysostom349@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
