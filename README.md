@@ -37,22 +37,22 @@ Total: **11,276** lines of code across **38** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,261 · **Forks**: 634 · **Open issues**: 452 · **Contributors**: 36
+- **Stars**: 11,272 · **Forks**: 635 · **Open issues**: 452 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 280 · **Open PRs**: 6 · **Closed issues**: 444 · **Open issues**: 8 · **Commits**: 487
+- **Releases**: 57 · **Merged PRs**: 280 · **Open PRs**: 7 · **Closed issues**: 444 · **Open issues**: 8 · **Commits**: 487
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 8 | 4 | 0 | 6 | 6 |
-| last60d | 2026-10-10 | 1 | 36 | 5 | 2 | 8 | 31 |
-| 90d | 2026-09-10 | 1 | 36 | 5 | 5 | 8 | 40 |
-| last180d | 2026-06-12 | 1 | 41 | 5 | 13 | 8 | 42 |
-| 360d | 2025-12-14 | 2 | 67 | 6 | 46 | 8 | 69 |
-| last720d | 2024-12-19 | 4 | 93 | 6 | 161 | 8 | 96 |
+| 30d | 2026-11-10 | 0 | 6 | 5 | 0 | 6 | 6 |
+| last60d | 2026-10-11 | 1 | 36 | 6 | 2 | 8 | 31 |
+| 90d | 2026-09-11 | 1 | 36 | 6 | 4 | 8 | 40 |
+| last180d | 2026-06-13 | 1 | 41 | 6 | 13 | 8 | 42 |
+| 360d | 2025-12-15 | 2 | 67 | 7 | 46 | 8 | 69 |
+| last720d | 2024-12-20 | 4 | 93 | 7 | 157 | 8 | 96 |
 
 ## Release assets
 
@@ -67,17 +67,6 @@ Total: **11,276** lines of code across **38** files in the top 5 languages.
 | [dufs-v0.47.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-pc-windows-msvc.zip) | 1.7 MiB | `native/win/x64` |
 | [dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz) | 2.0 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **48** distros on [repology.org](https://repology.org/project/dufs). **21** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.47.0` | ✅ latest |
-| Nix unstable | `0.47.0` | ✅ latest |
-| Void | `0.47.0` | ✅ latest |
-| Alpine edge | `0.47.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dufs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +76,4 @@ Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:04:36Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:38:51Z._
