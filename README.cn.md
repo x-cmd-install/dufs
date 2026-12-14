@@ -37,22 +37,22 @@ x install dufs
 
 ## 流行度
 
-- **Star**: 11,296 · **Fork**: 639 · **开放 issue**: 452 · **贡献者**: 36
+- **Star**: 11,303 · **Fork**: 640 · **开放 issue**: 452 · **贡献者**: 36
 
 ## 累计统计
 
-- **发布数**: 57 · **已合并 PR**: 280 · **开放 PR**: 7 · **已关闭 issue**: 444 · **开放 issue**: 8 · **提交数**: 487
+- **发布数**: 57 · **已合并 PR**: 280 · **开放 PR**: 8 · **已关闭 issue**: 444 · **开放 issue**: 8 · **提交数**: 487
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 3 | 5 | 0 | 6 | 0 |
-| last60d | 2026-10-14 | 1 | 25 | 6 | 2 | 8 | 17 |
-| 90d | 2026-09-14 | 1 | 36 | 6 | 4 | 8 | 40 |
-| last180d | 2026-06-16 | 1 | 40 | 6 | 12 | 8 | 42 |
-| 360d | 2025-12-18 | 2 | 67 | 7 | 46 | 8 | 69 |
-| last720d | 2024-12-23 | 4 | 93 | 7 | 157 | 8 | 95 |
+| 30d | 2026-11-14 | 0 | 0 | 6 | 0 | 6 | 0 |
+| last60d | 2026-10-15 | 1 | 24 | 7 | 2 | 8 | 17 |
+| 90d | 2026-09-15 | 1 | 36 | 7 | 4 | 8 | 40 |
+| last180d | 2026-06-17 | 1 | 40 | 7 | 12 | 8 | 42 |
+| 360d | 2025-12-19 | 2 | 67 | 8 | 46 | 8 | 69 |
+| last720d | 2024-12-24 | 4 | 92 | 8 | 152 | 8 | 95 |
 
 ## Release 资产
 
@@ -67,6 +67,17 @@ x install dufs
 | [dufs-v0.47.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-pc-windows-msvc.zip) | 1.7 MiB | `native/win/x64` |
 | [dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz) | 2.0 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/dufs) 上共有 **48** 个发行版报告此项目。**21** 个 ✅ 已是最新上游版本，**24** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.47.0` | ✅ latest |
+| Nix unstable | `0.47.0` | ✅ latest |
+| Void | `0.47.0` | ✅ latest |
+| Alpine edge | `0.47.0` | ✅ latest |
+
 ## 改进这些数据
 
 dufs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dufs` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +87,4 @@ dufs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T13:11:57Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T13:53:01Z._
