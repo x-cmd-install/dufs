@@ -37,22 +37,22 @@ Total: **11,276** lines of code across **38** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,309 · **Forks**: 641 · **Open issues**: 453 · **Contributors**: 36
+- **Stars**: 11,312 · **Forks**: 642 · **Open issues**: 453 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 280 · **Open PRs**: 8 · **Closed issues**: 444 · **Open issues**: 9 · **Commits**: 487
+- **Releases**: 57 · **Merged PRs**: 280 · **Open PRs**: 9 · **Closed issues**: 444 · **Open issues**: 9 · **Commits**: 487
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 6 | 0 | 7 | 0 |
-| last60d | 2026-10-16 | 1 | 21 | 7 | 2 | 9 | 17 |
-| 90d | 2026-09-16 | 1 | 36 | 7 | 4 | 9 | 40 |
-| last180d | 2026-06-18 | 1 | 40 | 7 | 12 | 9 | 42 |
-| 360d | 2025-12-20 | 2 | 67 | 8 | 46 | 9 | 69 |
-| last720d | 2024-12-25 | 4 | 92 | 8 | 150 | 9 | 94 |
+| 30d | 2026-11-16 | 0 | 0 | 6 | 0 | 5 | 0 |
+| last60d | 2026-10-17 | 1 | 18 | 8 | 2 | 9 | 17 |
+| 90d | 2026-09-17 | 1 | 36 | 8 | 4 | 9 | 40 |
+| last180d | 2026-06-19 | 1 | 40 | 8 | 12 | 9 | 42 |
+| 360d | 2025-12-21 | 2 | 67 | 9 | 46 | 9 | 69 |
+| last720d | 2024-12-26 | 4 | 92 | 9 | 149 | 9 | 94 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:29:35Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:44:04Z._
