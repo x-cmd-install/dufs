@@ -1,29 +1,15 @@
-- repo: liguros_stable
-  srcname: www-misc/dufs
-  visiblename: www-misc/dufs
-  version: 0.40.0
+- repo: openbsd
+  srcname: www/dufs
+  binname: dufs
+  visiblename: www/dufs
+  version: 0.45.0
   origversion: null
   status: outdated
-  summary: Dufs is a distinctive utility file server
+  summary: file server that supports static serving, uploading, webdav
   maintainers:
-    - fallback-mnt-liguros@repology
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
+    - ports@openbsd.org
   categories:
-    - www-misc
-- repo: liguros_develop
-  srcname: www-misc/dufs
-  visiblename: www-misc/dufs
-  version: 0.40.0
-  origversion: null
-  status: legacy
-  summary: Dufs is a distinctive utility file server
-  maintainers:
-    - ceres@ceressees.dev
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
-  categories:
-    - www-misc
+    - www
 - repo: alpine_3_23
   subrepo: community
   srcname: dufs
@@ -432,6 +418,32 @@
   origversion: null
   status: newest
   summary: Static file server
+- repo: liguros_stable
+  srcname: www-misc/dufs
+  visiblename: www-misc/dufs
+  version: 0.40.0
+  origversion: null
+  status: outdated
+  summary: Dufs is a distinctive utility file server
+  maintainers:
+    - fallback-mnt-liguros@repology
+  licenses:
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
+  categories:
+    - www-misc
+- repo: liguros_develop
+  srcname: www-misc/dufs
+  visiblename: www-misc/dufs
+  version: 0.40.0
+  origversion: null
+  status: legacy
+  summary: Dufs is a distinctive utility file server
+  maintainers:
+    - ceres@ceressees.dev
+  licenses:
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
+  categories:
+    - www-misc
 - repo: liguros_develop
   srcname: www-misc/dufs
   visiblename: www-misc/dufs
@@ -543,18 +555,6 @@
   maintainers:
     - hi@ketanvijayvargiya.com
     - holymonson@gmail.com
-- repo: openbsd
-  srcname: www/dufs
-  binname: dufs
-  visiblename: www/dufs
-  version: 0.45.0
-  origversion: null
-  status: outdated
-  summary: file server that supports static serving, uploading, webdav
-  maintainers:
-    - ports@openbsd.org
-  categories:
-    - www
 - repo: openwrt_24_10_x86_64
   subrepo: packages
   srcname: feeds/packages/net/dufs
