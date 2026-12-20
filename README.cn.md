@@ -14,11 +14,11 @@ x install dufs
 
 ## 代码洞察
 
-合计: **14,851** 行代码（覆盖前 5 种语言、共 **40** 个文件）。
+合计: **15,041** 行代码（覆盖前 5 种语言、共 **40** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 13,403 | 272 | 1,252 | 36 |
+| Rust | 13,593 | 274 | 1,271 | 36 |
 | JavaScript | 939 | 160 | 103 | 1 |
 | Css | 272 | 4 | 52 | 1 |
 | Html | 135 | 0 | 3 | 1 |
@@ -32,27 +32,27 @@ x install dufs
 ## 发布
 
 - **最新版本**: `v0.48.0-rc1` (2026-10-17)
-- **最近提交**: 2026-12-19
+- **最近提交**: 2026-12-20
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 11,327 · **Fork**: 641 · **开放 issue**: 453 · **贡献者**: 39
+- **Star**: 11,332 · **Fork**: 641 · **开放 issue**: 453 · **贡献者**: 39
 
 ## 累计统计
 
-- **发布数**: 58 · **已合并 PR**: 301 · **开放 PR**: 3 · **已关闭 issue**: 452 · **开放 issue**: 1 · **提交数**: 508
+- **发布数**: 58 · **已合并 PR**: 304 · **开放 PR**: 2 · **已关闭 issue**: 452 · **开放 issue**: 1 · **提交数**: 511
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 21 | 2 | 5 | 0 | 21 |
-| last60d | 2026-10-20 | 1 | 38 | 2 | 10 | 1 | 38 |
-| 90d | 2026-09-20 | 2 | 57 | 2 | 12 | 1 | 61 |
-| last180d | 2026-06-22 | 2 | 61 | 2 | 20 | 1 | 63 |
-| 360d | 2025-12-24 | 3 | 88 | 3 | 54 | 1 | 90 |
-| last720d | 2024-12-29 | 5 | 112 | 3 | 155 | 1 | 114 |
+| 30d | 2026-11-20 | 1 | 24 | 1 | 5 | 0 | 24 |
+| last60d | 2026-10-21 | 1 | 36 | 1 | 10 | 1 | 35 |
+| 90d | 2026-09-21 | 2 | 60 | 1 | 12 | 1 | 64 |
+| last180d | 2026-06-23 | 2 | 64 | 1 | 20 | 1 | 64 |
+| 360d | 2025-12-25 | 3 | 91 | 2 | 54 | 1 | 93 |
+| last720d | 2024-12-30 | 5 | 115 | 2 | 155 | 1 | 117 |
 
 ## Release 资产
 
@@ -67,6 +67,17 @@ x install dufs
 | [dufs-v0.47.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-pc-windows-msvc.zip) | 1.7 MiB | `native/win/x64` |
 | [dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz) | 2.0 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/dufs) 上共有 **48** 个发行版报告此项目。**21** 个 ✅ 已是最新上游版本，**24** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.47.0` | ✅ latest |
+| Nix unstable | `0.47.0` | ✅ latest |
+| Void | `0.47.0` | ✅ latest |
+| Alpine edge | `0.47.0` | ✅ latest |
+
 ## 改进这些数据
 
 dufs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dufs` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +87,4 @@ dufs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T04:56:15Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T04:49:10Z._

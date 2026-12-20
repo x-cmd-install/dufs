@@ -14,11 +14,11 @@ x install dufs
 
 ## Code insight
 
-Total: **14,851** lines of code across **40** files in the top 5 languages.
+Total: **15,041** lines of code across **40** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,403 | 272 | 1,252 | 36 |
+| Rust | 13,593 | 274 | 1,271 | 36 |
 | JavaScript | 939 | 160 | 103 | 1 |
 | Css | 272 | 4 | 52 | 1 |
 | Html | 135 | 0 | 3 | 1 |
@@ -32,27 +32,27 @@ Total: **14,851** lines of code across **40** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.48.0-rc1` (2026-10-17)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,327 · **Forks**: 641 · **Open issues**: 453 · **Contributors**: 39
+- **Stars**: 11,332 · **Forks**: 641 · **Open issues**: 453 · **Contributors**: 39
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 301 · **Open PRs**: 3 · **Closed issues**: 452 · **Open issues**: 1 · **Commits**: 508
+- **Releases**: 58 · **Merged PRs**: 304 · **Open PRs**: 2 · **Closed issues**: 452 · **Open issues**: 1 · **Commits**: 511
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 21 | 2 | 5 | 0 | 21 |
-| last60d | 2026-10-20 | 1 | 38 | 2 | 10 | 1 | 38 |
-| 90d | 2026-09-20 | 2 | 57 | 2 | 12 | 1 | 61 |
-| last180d | 2026-06-22 | 2 | 61 | 2 | 20 | 1 | 63 |
-| 360d | 2025-12-24 | 3 | 88 | 3 | 54 | 1 | 90 |
-| last720d | 2024-12-29 | 5 | 112 | 3 | 155 | 1 | 114 |
+| 30d | 2026-11-20 | 1 | 24 | 1 | 5 | 0 | 24 |
+| last60d | 2026-10-21 | 1 | 36 | 1 | 10 | 1 | 35 |
+| 90d | 2026-09-21 | 2 | 60 | 1 | 12 | 1 | 64 |
+| last180d | 2026-06-23 | 2 | 64 | 1 | 20 | 1 | 64 |
+| 360d | 2025-12-25 | 3 | 91 | 2 | 54 | 1 | 93 |
+| last720d | 2024-12-30 | 5 | 115 | 2 | 155 | 1 | 117 |
 
 ## Release assets
 
@@ -67,6 +67,17 @@ Total: **14,851** lines of code across **40** files in the top 5 languages.
 | [dufs-v0.47.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-pc-windows-msvc.zip) | 1.7 MiB | `native/win/x64` |
 | [dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.47.0/dufs-v0.47.0-x86_64-unknown-linux-musl.tar.gz) | 2.0 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **48** distros on [repology.org](https://repology.org/project/dufs). **21** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.47.0` | ✅ latest |
+| Nix unstable | `0.47.0` | ✅ latest |
+| Void | `0.47.0` | ✅ latest |
+| Alpine edge | `0.47.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dufs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +87,4 @@ Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:56:15Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:49:10Z._
