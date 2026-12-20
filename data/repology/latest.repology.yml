@@ -114,6 +114,18 @@
     - qaq@qaq.land
   licenses:
     - MIT OR Apache-2.0
+- repo: openwrt_24_10_x86_64
+  subrepo: packages
+  srcname: feeds/packages/net/dufs
+  binname: dufs
+  visiblename: dufs
+  version: 0.46.0
+  origversion: 0.46.0-r1
+  status: outdated
+  maintainers:
+    - cnsztl@immortalwrt.org
+  categories:
+    - net
 - repo: alpine_3_24
   subrepo: community
   srcname: dufs
@@ -398,6 +410,15 @@
     - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
   categories:
     - www-misc
+- repo: scoop
+  subrepo: main
+  binname: dufs
+  visiblename: dufs
+  version: 0.47.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT|Apache
 - repo: gentoo_ovl_guru
   srcname: www-misc/dufs
   visiblename: www-misc/dufs
@@ -555,27 +576,6 @@
   maintainers:
     - hi@ketanvijayvargiya.com
     - holymonson@gmail.com
-- repo: openwrt_24_10_x86_64
-  subrepo: packages
-  srcname: feeds/packages/net/dufs
-  binname: dufs
-  visiblename: dufs
-  version: 0.46.0
-  origversion: 0.46.0-r1
-  status: outdated
-  maintainers:
-    - cnsztl@immortalwrt.org
-  categories:
-    - net
-- repo: scoop
-  subrepo: main
-  binname: dufs
-  visiblename: dufs
-  version: 0.47.0
-  origversion: null
-  status: newest
-  licenses:
-    - MIT|Apache
 - repo: termux
   srcname: dufs
   binname: dufs
