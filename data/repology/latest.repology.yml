@@ -114,18 +114,6 @@
     - qaq@qaq.land
   licenses:
     - MIT OR Apache-2.0
-- repo: openwrt_24_10_x86_64
-  subrepo: packages
-  srcname: feeds/packages/net/dufs
-  binname: dufs
-  visiblename: dufs
-  version: 0.46.0
-  origversion: 0.46.0-r1
-  status: outdated
-  maintainers:
-    - cnsztl@immortalwrt.org
-  categories:
-    - net
 - repo: alpine_3_24
   subrepo: community
   srcname: dufs
@@ -410,15 +398,6 @@
     - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
   categories:
     - www-misc
-- repo: scoop
-  subrepo: main
-  binname: dufs
-  visiblename: dufs
-  version: 0.47.0
-  origversion: null
-  status: newest
-  licenses:
-    - MIT|Apache
 - repo: gentoo_ovl_guru
   srcname: www-misc/dufs
   visiblename: www-misc/dufs
@@ -439,6 +418,20 @@
   origversion: null
   status: newest
   summary: Static file server
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: dufs
+  binname: dufs
+  visiblename: dufs
+  version: 0.47.0
+  origversion: 0.47.0_1
+  status: newest
+  summary: File server that supports static serving, uploading, searching, etc
+  maintainers:
+    - chrysostom349@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: liguros_stable
   srcname: www-misc/dufs
   visiblename: www-misc/dufs
@@ -576,6 +569,27 @@
   maintainers:
     - hi@ketanvijayvargiya.com
     - holymonson@gmail.com
+- repo: openwrt_24_10_x86_64
+  subrepo: packages
+  srcname: feeds/packages/net/dufs
+  binname: dufs
+  visiblename: dufs
+  version: 0.46.0
+  origversion: 0.46.0-r1
+  status: outdated
+  maintainers:
+    - cnsztl@immortalwrt.org
+  categories:
+    - net
+- repo: scoop
+  subrepo: main
+  binname: dufs
+  visiblename: dufs
+  version: 0.47.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT|Apache
 - repo: termux
   srcname: dufs
   binname: dufs
@@ -586,17 +600,3 @@
   summary: A file server that supports static serving, uploading, searching, accessing control, webdav...
   maintainers:
     - termux@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: dufs
-  binname: dufs
-  visiblename: dufs
-  version: 0.47.0
-  origversion: 0.47.0_1
-  status: newest
-  summary: File server that supports static serving, uploading, searching, etc
-  maintainers:
-    - chrysostom349@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
