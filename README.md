@@ -37,7 +37,7 @@ Total: **15,041** lines of code across **40** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,332 · **Forks**: 641 · **Open issues**: 453 · **Contributors**: 39
+- **Stars**: 11,342 · **Forks**: 641 · **Open issues**: 453 · **Contributors**: 39
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **15,041** lines of code across **40** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 24 | 1 | 5 | 0 | 24 |
-| last60d | 2026-10-21 | 1 | 36 | 1 | 10 | 1 | 35 |
-| 90d | 2026-09-21 | 2 | 60 | 1 | 12 | 1 | 64 |
-| last180d | 2026-06-23 | 2 | 64 | 1 | 20 | 1 | 64 |
-| 360d | 2025-12-25 | 3 | 91 | 2 | 54 | 1 | 93 |
-| last720d | 2024-12-30 | 5 | 115 | 2 | 155 | 1 | 117 |
+| 30d | 2026-11-21 | 1 | 24 | 1 | 5 | 0 | 24 |
+| last60d | 2026-10-22 | 1 | 35 | 1 | 10 | 1 | 35 |
+| 90d | 2026-09-22 | 2 | 60 | 1 | 12 | 1 | 64 |
+| last180d | 2026-06-24 | 2 | 64 | 1 | 20 | 1 | 64 |
+| 360d | 2025-12-26 | 3 | 91 | 2 | 54 | 1 | 93 |
+| last720d | 2024-12-31 | 5 | 115 | 2 | 153 | 1 | 117 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:49:10Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:17:26Z._
