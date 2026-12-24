@@ -14,15 +14,15 @@ x install dufs
 
 ## Code insight
 
-Total: **15,193** lines of code across **40** files in the top 5 languages.
+Total: **15,660** lines of code across **40** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,746 | 278 | 1,287 | 36 |
-| JavaScript | 939 | 160 | 103 | 1 |
+| Rust | 14,212 | 287 | 1,327 | 36 |
+| JavaScript | 941 | 161 | 104 | 1 |
 | Css | 272 | 4 | 52 | 1 |
 | Html | 135 | 0 | 3 | 1 |
-| Toml | 77 | 0 | 5 | 1 |
+| Toml | 76 | 0 | 5 | 1 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **15,193** lines of code across **40** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.48.0` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,356 · **Forks**: 642 · **Open issues**: 455 · **Contributors**: 40
+- **Stars**: 11,360 · **Forks**: 643 · **Open issues**: 456 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 310 · **Open PRs**: 1 · **Closed issues**: 454 · **Open issues**: 1 · **Commits**: 517
+- **Releases**: 58 · **Merged PRs**: 320 · **Open PRs**: 1 · **Closed issues**: 455 · **Open issues**: 1 · **Commits**: 527
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 30 | 0 | 6 | 0 | 30 |
-| last60d | 2026-10-24 | 1 | 41 | 0 | 11 | 1 | 41 |
-| 90d | 2026-09-24 | 2 | 66 | 0 | 13 | 1 | 70 |
-| last180d | 2026-06-26 | 2 | 70 | 0 | 22 | 1 | 70 |
-| 360d | 2025-12-28 | 3 | 97 | 1 | 56 | 1 | 99 |
-| last720d | 2025-01-02 | 5 | 120 | 1 | 153 | 1 | 123 |
+| 30d | 2026-11-24 | 1 | 40 | 0 | 6 | 0 | 40 |
+| last60d | 2026-10-25 | 1 | 51 | 0 | 12 | 1 | 51 |
+| 90d | 2026-09-25 | 2 | 76 | 0 | 14 | 1 | 80 |
+| last180d | 2026-06-27 | 2 | 80 | 0 | 23 | 1 | 80 |
+| 360d | 2025-12-29 | 3 | 107 | 1 | 57 | 1 | 109 |
+| last720d | 2025-01-03 | 5 | 130 | 1 | 154 | 1 | 132 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:50:47Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:53:52Z._
