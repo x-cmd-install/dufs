@@ -14,12 +14,12 @@ x install dufs
 
 ## Code insight
 
-Total: **15,660** lines of code across **40** files in the top 5 languages.
+Total: **17,368** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 14,212 | 287 | 1,327 | 36 |
-| JavaScript | 941 | 161 | 104 | 1 |
+| Rust | 15,681 | 331 | 1,457 | 38 |
+| JavaScript | 1,180 | 167 | 108 | 1 |
 | Css | 272 | 4 | 52 | 1 |
 | Html | 135 | 0 | 3 | 1 |
 | Toml | 76 | 0 | 5 | 1 |
@@ -31,41 +31,41 @@ Total: **15,660** lines of code across **40** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.48.0` (2026-12-22)
-- **Last commit**: 2026-12-24
+- **Latest**: `v0.49.0` (2026-12-25)
+- **Last commit**: 2026-12-25
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,360 · **Forks**: 643 · **Open issues**: 456 · **Contributors**: 40
+- **Stars**: 11,364 · **Forks**: 645 · **Open issues**: 457 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 320 · **Open PRs**: 1 · **Closed issues**: 455 · **Open issues**: 1 · **Commits**: 527
+- **Releases**: 59 · **Merged PRs**: 338 · **Open PRs**: 1 · **Closed issues**: 456 · **Open issues**: 1 · **Commits**: 545
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 40 | 0 | 6 | 0 | 40 |
-| last60d | 2026-10-25 | 1 | 51 | 0 | 12 | 1 | 51 |
-| 90d | 2026-09-25 | 2 | 76 | 0 | 14 | 1 | 80 |
-| last180d | 2026-06-27 | 2 | 80 | 0 | 23 | 1 | 80 |
-| 360d | 2025-12-29 | 3 | 107 | 1 | 57 | 1 | 109 |
-| last720d | 2025-01-03 | 5 | 130 | 1 | 154 | 1 | 132 |
+| 30d | 2026-11-25 | 2 | 57 | 0 | 7 | 0 | 58 |
+| last60d | 2026-10-26 | 2 | 68 | 0 | 13 | 1 | 69 |
+| 90d | 2026-09-26 | 3 | 94 | 0 | 15 | 1 | 98 |
+| last180d | 2026-06-28 | 3 | 98 | 0 | 24 | 1 | 98 |
+| 360d | 2025-12-30 | 4 | 125 | 1 | 58 | 1 | 127 |
+| last720d | 2025-01-04 | 6 | 148 | 1 | 154 | 1 | 150 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dufs-v0.48.0-aarch64-apple-darwin.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-aarch64-apple-darwin.tar.gz) | 1.9 MiB | `native/darwin/arm64` |
-| [dufs-v0.48.0-aarch64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-aarch64-pc-windows-msvc.zip) | 1.9 MiB | `native/win/arm64` |
-| [dufs-v0.48.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-aarch64-unknown-linux-musl.tar.gz) | 2.1 MiB | `native/linux/arm64/musl` |
-| [dufs-v0.48.0-arm-unknown-linux-musleabihf.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-arm-unknown-linux-musleabihf.tar.gz) | 2.0 MiB | `native/linux/arm/musl` |
-| [dufs-v0.48.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-armv7-unknown-linux-musleabihf.tar.gz) | 2.0 MiB | `native/linux/arm/musl` |
-| [dufs-v0.48.0-x86_64-apple-darwin.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-x86_64-apple-darwin.tar.gz) | 2.1 MiB | `native/darwin/x64` |
-| [dufs-v0.48.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-x86_64-pc-windows-msvc.zip) | 2.0 MiB | `native/win/x64` |
-| [dufs-v0.48.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.48.0/dufs-v0.48.0-x86_64-unknown-linux-musl.tar.gz) | 2.2 MiB | `native/linux/x64/musl` |
+| [dufs-v0.49.0-aarch64-apple-darwin.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-aarch64-apple-darwin.tar.gz) | 1.9 MiB | `native/darwin/arm64` |
+| [dufs-v0.49.0-aarch64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-aarch64-pc-windows-msvc.zip) | 1.9 MiB | `native/win/arm64` |
+| [dufs-v0.49.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-aarch64-unknown-linux-musl.tar.gz) | 2.1 MiB | `native/linux/arm64/musl` |
+| [dufs-v0.49.0-arm-unknown-linux-musleabihf.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-arm-unknown-linux-musleabihf.tar.gz) | 2.0 MiB | `native/linux/arm/musl` |
+| [dufs-v0.49.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-armv7-unknown-linux-musleabihf.tar.gz) | 2.0 MiB | `native/linux/arm/musl` |
+| [dufs-v0.49.0-x86_64-apple-darwin.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-apple-darwin.tar.gz) | 2.1 MiB | `native/darwin/x64` |
+| [dufs-v0.49.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-pc-windows-msvc.zip) | 2.0 MiB | `native/win/x64` |
+| [dufs-v0.49.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-unknown-linux-musl.tar.gz) | 2.2 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:53:52Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:44:58Z._
