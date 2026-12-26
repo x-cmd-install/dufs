@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2022167,
       "digest": "sha256:3b3acecee172b63b9fd302f1f41823c9a5b2ea35b6838127827a06a888c4f808",
-      "download_count": 10,
+      "download_count": 63,
       "created_at": "2026-12-25T05:05:01Z",
       "updated_at": "2026-12-25T05:05:02Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1991353,
       "digest": "sha256:e7ea545001be96f6451ea5dea85dabac5a863de984c72f18739b7bd262b5912f",
-      "download_count": 11,
+      "download_count": 61,
       "created_at": "2026-12-25T05:02:48Z",
       "updated_at": "2026-12-25T05:02:49Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-aarch64-pc-windows-msvc.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2189535,
       "digest": "sha256:22b24199fd12eb28e9d80ffc889751c6fa2c718ce420c71550a297baed94197d",
-      "download_count": 11,
+      "download_count": 116,
       "created_at": "2026-12-25T05:02:13Z",
       "updated_at": "2026-12-25T05:02:14Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-aarch64-unknown-linux-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2100359,
       "digest": "sha256:563d048ca807f209635d995aa3d008c2fe5ce872a456aaaac51d41bd399c324f",
-      "download_count": 8,
+      "download_count": 22,
       "created_at": "2026-12-25T05:02:03Z",
       "updated_at": "2026-12-25T05:02:03Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-arm-unknown-linux-musleabihf.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2064812,
       "digest": "sha256:2f5e9458ae9caf7f040d782b7e8d9cf105521589f158386f00ec0a26f3b822d4",
-      "download_count": 9,
+      "download_count": 27,
       "created_at": "2026-12-25T05:02:11Z",
       "updated_at": "2026-12-25T05:02:14Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-armv7-unknown-linux-musleabihf.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2185263,
       "digest": "sha256:3bd5cd50b6c6d65ff4e8cde09c45e322be430c95726bd448f8a40502ca7e74a1",
-      "download_count": 9,
+      "download_count": 50,
       "created_at": "2026-12-25T05:02:37Z",
       "updated_at": "2026-12-25T05:02:40Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-apple-darwin.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2092269,
       "digest": "sha256:c51a2d4e8c7d6a95dba28ea37c83036e1c94a6a8c3c5a31ad656d1eca4bcd4f5",
-      "download_count": 16,
+      "download_count": 300,
       "created_at": "2026-12-25T05:03:07Z",
       "updated_at": "2026-12-25T05:03:08Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2349337,
       "digest": "sha256:2d86e3ea13391e123be73490f1e8c705bdda7b3de81c5c8f4231fc8bf0b72638",
-      "download_count": 25,
+      "download_count": 246,
       "created_at": "2026-12-25T05:02:03Z",
       "updated_at": "2026-12-25T05:02:03Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-unknown-linux-musl.tar.gz"
@@ -330,11 +330,11 @@
   "body": "### Features\r\n\r\n- Accept explicit offset ranges at EOF for PATCH ([#831](https://github.com/sigoden/dufs/issues/831))\r\n- Reject PUT requests with Content-Range ([#834](https://github.com/sigoden/dufs/issues/834))\r\n- Sign digest nonces with configurable secret ([#838](https://github.com/sigoden/dufs/issues/838))\r\n- Move tokengen-secret and nonce-secret into set ([#839](https://github.com/sigoden/dufs/issues/839))\r\n\r\n### Bug Fixes\r\n\r\n- Only sandbox SVG iframes in file view ([#835](https://github.com/sigoden/dufs/issues/835))\r\n- Remove digest nonce replay tracking ([#837](https://github.com/sigoden/dufs/issues/837))\r\n- Reject empty path items in auth rules ([#840](https://github.com/sigoden/dufs/issues/840))\r\n- Reject invalid Overwrite values and self COPY/MOVE ([#841](https://github.com/sigoden/dufs/issues/841))\r\n- Allow case-only MOVE renames ([#845](https://github.com/sigoden/dufs/issues/845))\r\n- Handle symlink entries correctly for MOVE, COPY, DELETE, and MKCOL ([#846](https://github.com/sigoden/dufs/issues/846))\r\n- Preserve new file creation under upload-only mode ([#847](https://github.com/sigoden/dufs/issues/847))\r\n- Reject new file editor for unusable paths ([#848](https://github.com/sigoden/dufs/issues/848))\r\n- Reject moving a symlink onto its target ([#850](https://github.com/sigoden/dufs/issues/850))\r\n- Fix upload retry, file move, and search/editor edge cases ([#851](https://github.com/sigoden/dufs/issues/851))\r\n- Correct WebDAV, Digest auth, and upload edge cases ([#854](https://github.com/sigoden/dufs/issues/854))\r\n- Stop symlink moves from overwriting files with loops ([#856](https://github.com/sigoden/dufs/issues/856))\r\n- Treat directory symlinks as directories on MOVE conflict ([#857](https://github.com/sigoden/dufs/issues/857))\r\n- Report destination entry type separately on MOVE conflicts ([#858](https://github.com/sigoden/dufs/issues/858))\r\n- Use PROPFIND to check file existence before creating ([#859](https://github.com/sigoden/dufs/issues/859))\r\n- Handle COPY, MOVE, and MKCOL path edge cases ([#860](https://github.com/sigoden/dufs/issues/860))\r\n- Resolve symlink aliases in MOVE self-containment check ([#864](https://github.com/sigoden/dufs/issues/864))\r\n- Preserve resumable uploads when resume check fails transiently ([#865](https://github.com/sigoden/dufs/issues/865))\r\n\r\n### Refactor\r\n\r\n- Reorder CLI help and document share tokens ([#833](https://github.com/sigoden/dufs/issues/833))\r\n- Prevent port probe sockets leaking into child processes on macOS ([#844](https://github.com/sigoden/dufs/issues/844))\r\n- Share filesystem path and identity helpers ([#849](https://github.com/sigoden/dufs/issues/849))\r\n- Address regressions introduced in d18234a ([#853](https://github.com/sigoden/dufs/issues/853))\r\n- Omit Content-Length for dynamic HEAD directory responses ([#861](https://github.com/sigoden/dufs/issues/861))\r\n\r\n**Full Changelog**: https://github.com/sigoden/dufs/compare/v0.48.0...v0.49.0",
   "reactions": {
     "url": "https://api.github.com/repos/sigoden/dufs/releases/496952153/reactions",
-    "total_count": 4,
+    "total_count": 5,
     "+1": 2,
     "-1": 0,
     "laugh": 0,
-    "hooray": 1,
+    "hooray": 2,
     "confused": 0,
     "heart": 1,
     "rocket": 0,
