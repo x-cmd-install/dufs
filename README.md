@@ -14,11 +14,11 @@ x install dufs
 
 ## Code insight
 
-Total: **17,938** lines of code across **42** files in the top 5 languages.
+Total: **21,680** lines of code across **70** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 16,251 | 340 | 1,492 | 38 |
+| Rust | 19,993 | 460 | 1,758 | 66 |
 | JavaScript | 1,180 | 167 | 108 | 1 |
 | Css | 272 | 4 | 52 | 1 |
 | Html | 135 | 0 | 3 | 1 |
@@ -32,27 +32,27 @@ Total: **17,938** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.49.0` (2026-12-25)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,379 · **Forks**: 646 · **Open issues**: 458 · **Contributors**: 41
+- **Stars**: 11,387 · **Forks**: 646 · **Open issues**: 458 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 344 · **Open PRs**: 1 · **Closed issues**: 457 · **Open issues**: 1 · **Commits**: 551
+- **Releases**: 59 · **Merged PRs**: 350 · **Open PRs**: 1 · **Closed issues**: 457 · **Open issues**: 1 · **Commits**: 557
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 63 | 0 | 7 | 0 | 64 |
-| last60d | 2026-10-29 | 2 | 73 | 0 | 13 | 1 | 72 |
-| 90d | 2026-09-29 | 3 | 100 | 0 | 16 | 1 | 104 |
-| last180d | 2026-07-01 | 3 | 103 | 0 | 25 | 1 | 104 |
-| 360d | 2026-01-02 | 4 | 131 | 1 | 59 | 1 | 133 |
-| last720d | 2025-01-07 | 6 | 154 | 1 | 153 | 1 | 156 |
+| 30d | 2026-11-29 | 2 | 69 | 0 | 7 | 0 | 70 |
+| last60d | 2026-10-30 | 2 | 78 | 0 | 12 | 1 | 78 |
+| 90d | 2026-09-30 | 3 | 106 | 0 | 16 | 1 | 110 |
+| last180d | 2026-07-02 | 3 | 109 | 0 | 25 | 1 | 110 |
+| 360d | 2026-01-03 | 4 | 137 | 1 | 59 | 1 | 139 |
+| last720d | 2025-01-08 | 6 | 160 | 1 | 153 | 1 | 162 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for dufs lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:59:44Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:57:30Z._
