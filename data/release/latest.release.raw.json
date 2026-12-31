@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2022167,
       "digest": "sha256:3b3acecee172b63b9fd302f1f41823c9a5b2ea35b6838127827a06a888c4f808",
-      "download_count": 217,
+      "download_count": 251,
       "created_at": "2026-12-25T05:05:01Z",
       "updated_at": "2026-12-25T05:05:02Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1991353,
       "digest": "sha256:e7ea545001be96f6451ea5dea85dabac5a863de984c72f18739b7bd262b5912f",
-      "download_count": 226,
+      "download_count": 268,
       "created_at": "2026-12-25T05:02:48Z",
       "updated_at": "2026-12-25T05:02:49Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-aarch64-pc-windows-msvc.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2189535,
       "digest": "sha256:22b24199fd12eb28e9d80ffc889751c6fa2c718ce420c71550a297baed94197d",
-      "download_count": 383,
+      "download_count": 440,
       "created_at": "2026-12-25T05:02:13Z",
       "updated_at": "2026-12-25T05:02:14Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-aarch64-unknown-linux-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2100359,
       "digest": "sha256:563d048ca807f209635d995aa3d008c2fe5ce872a456aaaac51d41bd399c324f",
-      "download_count": 49,
+      "download_count": 57,
       "created_at": "2026-12-25T05:02:03Z",
       "updated_at": "2026-12-25T05:02:03Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-arm-unknown-linux-musleabihf.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2064812,
       "digest": "sha256:2f5e9458ae9caf7f040d782b7e8d9cf105521589f158386f00ec0a26f3b822d4",
-      "download_count": 73,
+      "download_count": 87,
       "created_at": "2026-12-25T05:02:11Z",
       "updated_at": "2026-12-25T05:02:14Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-armv7-unknown-linux-musleabihf.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2185263,
       "digest": "sha256:3bd5cd50b6c6d65ff4e8cde09c45e322be430c95726bd448f8a40502ca7e74a1",
-      "download_count": 144,
+      "download_count": 158,
       "created_at": "2026-12-25T05:02:37Z",
       "updated_at": "2026-12-25T05:02:40Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-apple-darwin.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2092269,
       "digest": "sha256:c51a2d4e8c7d6a95dba28ea37c83036e1c94a6a8c3c5a31ad656d1eca4bcd4f5",
-      "download_count": 1018,
+      "download_count": 1187,
       "created_at": "2026-12-25T05:03:07Z",
       "updated_at": "2026-12-25T05:03:08Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2349337,
       "digest": "sha256:2d86e3ea13391e123be73490f1e8c705bdda7b3de81c5c8f4231fc8bf0b72638",
-      "download_count": 1680,
+      "download_count": 1862,
       "created_at": "2026-12-25T05:02:03Z",
       "updated_at": "2026-12-25T05:02:03Z",
       "browser_download_url": "https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-unknown-linux-musl.tar.gz"
