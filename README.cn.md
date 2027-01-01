@@ -37,7 +37,7 @@ x install dufs
 
 ## 流行度
 
-- **Star**: 11,402 · **Fork**: 649 · **开放 issue**: 461 · **贡献者**: 44
+- **Star**: 11,404 · **Fork**: 650 · **开放 issue**: 461 · **贡献者**: 44
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install dufs
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 79 | 0 | 10 | 0 | 81 |
-| last60d | 2026-11-01 | 2 | 88 | 0 | 15 | 1 | 89 |
-| 90d | 2026-10-02 | 3 | 116 | 0 | 19 | 1 | 121 |
-| last180d | 2026-07-04 | 3 | 119 | 0 | 28 | 1 | 121 |
-| 360d | 2026-01-05 | 4 | 147 | 1 | 61 | 1 | 150 |
-| last720d | 2025-01-10 | 6 | 170 | 1 | 156 | 1 | 173 |
+| 30d | 2026-12-02 | 2 | 79 | 0 | 10 | 0 | 81 |
+| last60d | 2026-11-02 | 2 | 88 | 0 | 15 | 1 | 89 |
+| 90d | 2026-10-03 | 3 | 116 | 0 | 19 | 1 | 121 |
+| last180d | 2026-07-05 | 3 | 119 | 0 | 28 | 1 | 121 |
+| 360d | 2026-01-06 | 4 | 147 | 1 | 61 | 1 | 150 |
+| last720d | 2025-01-11 | 6 | 170 | 1 | 156 | 1 | 173 |
 
 ## Release 资产
 
@@ -67,6 +67,17 @@ x install dufs
 | [dufs-v0.49.0-x86_64-pc-windows-msvc.zip](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-pc-windows-msvc.zip) | 2.0 MiB | `native/win/x64` |
 | [dufs-v0.49.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/sigoden/dufs/releases/download/v0.49.0/dufs-v0.49.0-x86_64-unknown-linux-musl.tar.gz) | 2.2 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/dufs) 上共有 **50** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**37** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.49.0` | ✅ latest |
+| Nix unstable | `0.49.0` | ✅ latest |
+| Void | `0.47.0` | ⚠️ outdated |
+| Alpine edge | `0.47.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 dufs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dufs` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +87,4 @@ dufs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:05:42Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:33:53Z._
