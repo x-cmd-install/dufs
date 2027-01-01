@@ -1,15 +1,3 @@
-- repo: openbsd
-  srcname: www/dufs
-  binname: dufs
-  visiblename: www/dufs
-  version: 0.45.0
-  origversion: null
-  status: outdated
-  summary: file server that supports static serving, uploading, webdav
-  maintainers:
-    - ports@openbsd.org
-  categories:
-    - www
 - repo: alpine_3_23
   subrepo: community
   srcname: dufs
@@ -147,7 +135,7 @@
   visiblename: dufs
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: A file server that supports static serving, uploading, searching, accessing control, webdav...
   maintainers:
     - qaq@qaq.land
@@ -160,7 +148,7 @@
   visiblename: dufs-bash-completion
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: Bash completions for dufs
   maintainers:
     - qaq@qaq.land
@@ -173,7 +161,7 @@
   visiblename: dufs-doc
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: A file server that supports static serving, uploading, searching, accessing control, webdav... (documentation)
   maintainers:
     - qaq@qaq.land
@@ -186,7 +174,7 @@
   visiblename: dufs-fish-completion
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: Fish completions for dufs
   maintainers:
     - qaq@qaq.land
@@ -199,7 +187,7 @@
   visiblename: dufs-openrc
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: A file server that supports static serving, uploading, searching, accessing control, webdav... (OpenRC init scripts)
   maintainers:
     - qaq@qaq.land
@@ -212,7 +200,7 @@
   visiblename: dufs-zsh-completion
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: Zsh completions for dufs
   maintainers:
     - qaq@qaq.land
@@ -225,7 +213,7 @@
   visiblename: dufs
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: A file server that supports static serving, uploading, searching, accessing control, webdav...
   maintainers:
     - qaq@qaq.land
@@ -238,7 +226,7 @@
   visiblename: dufs-bash-completion
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: Bash completions for dufs
   maintainers:
     - qaq@qaq.land
@@ -251,7 +239,7 @@
   visiblename: dufs-doc
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: A file server that supports static serving, uploading, searching, accessing control, webdav... (documentation)
   maintainers:
     - qaq@qaq.land
@@ -264,7 +252,7 @@
   visiblename: dufs-fish-completion
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: Fish completions for dufs
   maintainers:
     - qaq@qaq.land
@@ -277,7 +265,7 @@
   visiblename: dufs-openrc
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: A file server that supports static serving, uploading, searching, accessing control, webdav... (OpenRC init scripts)
   maintainers:
     - qaq@qaq.land
@@ -290,7 +278,7 @@
   visiblename: dufs-zsh-completion
   version: 0.47.0
   origversion: 0.47.0-r0
-  status: newest
+  status: outdated
   summary: Zsh completions for dufs
   maintainers:
     - qaq@qaq.land
@@ -332,8 +320,8 @@
   srcname: dufs
   binname: dufs
   visiblename: dufs
-  version: 0.47.0
-  origversion: 0.47.0-1
+  version: 0.49.0
+  origversion: 0.49.0-3
   status: newest
   summary: A distinctive utility file server that supports static serving, uploading, searching, accessing control, webdav...
   maintainers:
@@ -345,8 +333,8 @@
   srcname: dufs-bin
   binname: dufs-bin
   visiblename: dufs-bin
-  version: 0.47.0
-  origversion: 0.47.0-1
+  version: 0.49.0
+  origversion: 0.49.0-1
   status: newest
   summary: Dufs is a distinctive utility file server that supports static serving, uploading, searching, accessing control, webdav...
   maintainers:
@@ -369,7 +357,7 @@
 - repo: crates_io
   srcname: dufs
   visiblename: dufs
-  version: 0.47.0
+  version: 0.49.0
   origversion: null
   status: newest
   summary: Dufs is a distinctive utility file server
@@ -377,9 +365,9 @@
   srcname: www/dufs
   binname: dufs
   visiblename: www/dufs
-  version: 0.46.0
-  origversion: 0.46.0_3
-  status: outdated
+  version: 0.49.0
+  origversion: null
+  status: newest
   summary: HTTP File Server
   maintainers:
     - ashish@freebsd.org
@@ -414,24 +402,10 @@
 - repo: homebrew
   srcname: dufs
   visiblename: dufs
-  version: 0.47.0
+  version: 0.49.0
   origversion: null
   status: newest
   summary: Static file server
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: dufs
-  binname: dufs
-  visiblename: dufs
-  version: 0.47.0
-  origversion: 0.47.0_1
-  status: newest
-  summary: File server that supports static serving, uploading, searching, etc
-  maintainers:
-    - chrysostom349@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: liguros_stable
   srcname: www-misc/dufs
   visiblename: www-misc/dufs
@@ -554,7 +528,7 @@
   visiblename: dufs
   version: 0.47.0
   origversion: null
-  status: newest
+  status: outdated
   summary: File server that supports static serving, uploading, searching, accessing control, webdav
   maintainers:
     - hi@ketanvijayvargiya.com
@@ -562,13 +536,25 @@
 - repo: nix_unstable
   srcname: dufs
   visiblename: dufs
-  version: 0.47.0
+  version: 0.49.0
   origversion: null
   status: newest
   summary: File server that supports static serving, uploading, searching, accessing control, webdav
   maintainers:
     - hi@ketanvijayvargiya.com
     - holymonson@gmail.com
+- repo: openbsd
+  srcname: www/dufs
+  binname: dufs
+  visiblename: www/dufs
+  version: 0.45.0
+  origversion: null
+  status: outdated
+  summary: file server that supports static serving, uploading, webdav
+  maintainers:
+    - ports@openbsd.org
+  categories:
+    - www
 - repo: openwrt_24_10_x86_64
   subrepo: packages
   srcname: feeds/packages/net/dufs
@@ -585,7 +571,7 @@
   subrepo: main
   binname: dufs
   visiblename: dufs
-  version: 0.47.0
+  version: 0.49.0
   origversion: null
   status: newest
   licenses:
@@ -594,9 +580,48 @@
   srcname: dufs
   binname: dufs
   visiblename: dufs
-  version: 0.47.0
+  version: 0.49.0
   origversion: null
   status: newest
   summary: A file server that supports static serving, uploading, searching, accessing control, webdav...
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: dufs-bin
+  binname: dufs-bin
+  visiblename: dufs-bin
+  version: 0.49.0
+  origversion: 0.49.0-1
+  status: newest
+  summary: Dufs is a distinctive utility file server that supports static serving, uploading, searching, accessing control, webdav...
+  maintainers:
+    - gilcu3@aur
+  licenses:
+    - Apache
+    - MIT
+- repo: vaur
+  srcname: dufs-git
+  binname: dufs-git
+  visiblename: dufs-git
+  version: 0.46.0.r9.gb22ad6d
+  origversion: 0.46.0.r9.gb22ad6d-1
+  status: rolling
+  summary: A file server that supports static serving, uploading, searching, accessing control, webdav...
+  maintainers:
+    - seiuneko@aur
+  licenses:
+    - MIT OR Apache-2.0
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: dufs
+  binname: dufs
+  visiblename: dufs
+  version: 0.47.0
+  origversion: 0.47.0_1
+  status: outdated
+  summary: File server that supports static serving, uploading, searching, etc
+  maintainers:
+    - chrysostom349@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
