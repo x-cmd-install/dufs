@@ -1,0 +1,145 @@
+about:
+  description: "A file server that supports static serving, uploading, searching, accessing control, webdav..."
+  license: Apache-2.0
+  homepage: 
+  head: ffb3626
+  archived: false
+  latestVersion: "v0.49.0"
+  latestRelease: "v0.49.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:52:42Z
+timeline:
+  created: 2022-05-26
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-25
+  lastRelease: 2026-12-25
+  lastPrerelease: 
+popularity:
+  star: 11409
+  watcher: 57
+  fork: 650
+  release: 59
+  contributor: 44
+  pullRequest: 430
+  issue: 461
+language:
+  Rust: 955396
+  JavaScript: 46544
+  HTML: 7154
+  CSS: 5353
+  Dockerfile: 368
+  Shell: 343
+totalBytes: 1015158
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 2
+    mergedPR: 82
+    openPR: 1
+    closedIssue: 10
+    openIssue: 0
+    commit: 84
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 91
+    openPR: 1
+    closedIssue: 15
+    openIssue: 0
+    commit: 92
+  last90d:
+    since: 2026-10-04
+    release: 3
+    mergedPR: 119
+    openPR: 1
+    closedIssue: 19
+    openIssue: 1
+    commit: 124
+  last180d:
+    since: 2026-07-06
+    release: 3
+    mergedPR: 122
+    openPR: 1
+    closedIssue: 28
+    openIssue: 1
+    commit: 124
+  last360d:
+    since: 2026-01-07
+    release: 4
+    mergedPR: 150
+    openPR: 2
+    closedIssue: 61
+    openIssue: 1
+    commit: 153
+  last720d:
+    since: 2025-01-12
+    release: 6
+    mergedPR: 173
+    openPR: 2
+    closedIssue: 156
+    openIssue: 1
+    commit: 176
+total:
+  release: 59
+  mergedPR: 363
+  openPR: 2
+  closedIssue: 460
+  openIssue: 1
+  commit: 571
+---
+path: /home/runner/.x-repo/github.com/sigoden/dufs
+collectedAt: 2027-01-02T05:52:44Z
+loc:
+  Rust:
+    code: 23877
+    comments: 510
+    blanks: 1932
+    files: 66
+  JavaScript:
+    code: 1180
+    comments: 169
+    blanks: 108
+    files: 1
+  Css:
+    code: 272
+    comments: 4
+    blanks: 52
+    files: 1
+  Html:
+    code: 135
+    comments: 0
+    blanks: 3
+    files: 1
+  Toml:
+    code: 76
+    comments: 0
+    blanks: 5
+    files: 1
+  Dockerfile:
+    code: 11
+    comments: 0
+    blanks: 3
+    files: 1
+  Yaml:
+    code: 9
+    comments: 0
+    blanks: 0
+    files: 1
+  Sh:
+    code: 4
+    comments: 1
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1082
+    blanks: 502
+    files: 3
+total:
+  code: 25607
+  comments: 2383
+  blanks: 2650
+  files: 76
+---
+
+---
